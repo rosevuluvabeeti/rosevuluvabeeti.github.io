@@ -63,3 +63,5 @@ Learning, practice, and workspaces share an italic 18px note and a small decorat
 GitHub confirmed the username `rose-4050`; the repository and local remote now use `rose-4050/rose-4050.github.io`. The canonical origin and portfolio GitHub links use Rose’s new identity. Cat captions cycle through “Purr…”, “Stretchy stretch.”, and “Yum.” The footer includes a small maple-colored butterfly. Reading and life headings and the golden-skies/fall text match Rose’s latest edits.
 
 Local build, assets, anchors, and publication checks pass. Desktop and 390px mobile layouts fit without overflow. Cat states and interest selections were exercised in the browser; no console errors were observed. The longer research heading wraps naturally on mobile.
+
+The final release is live at `https://rose-4050.github.io/`. All 49 output files passed unauthenticated HTTPS checks; the five main files match the local output exactly. The public page has the correct canonical URL and no links to the old GitHub owner. GitHub profile website and LinkedIn fields point to the Rose URLs.

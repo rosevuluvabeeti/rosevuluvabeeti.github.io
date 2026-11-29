@@ -43,4 +43,6 @@ The photo and illustrated-note update deployed successfully from `70dc2083ab627b
 
 GitHub confirmed the account rename to `rose-4050` on November 29, 2026. The portfolio repository was renamed to `rose-4050.github.io`, its local remote now uses the new owner and name, and the configured public origin is `https://rose-4050.github.io`. GitHub profile and project links in the website use the new owner. GitHub does not redirect old profile or Pages URLs after an account rename, so share the new root URL from now on.
 
-The final identity update and personal-copy changes are awaiting deployment verification.
+The identity update deployed successfully from `6db76e2d739ddfc799f8a3d99c3c363a0639ae66`: [successful run](https://github.com/rose-4050/rose-4050.github.io/actions/runs/46314853683). All five main output files match the reviewed local build byte-for-byte, and all 44 assets respond successfully over HTTPS without authentication. Public-browser checks confirm the Rose canonical URL, no old GitHub-owner links in the page, working cat captions, and a 390px layout without overflow or console errors.
+
+The GitHub public profile now links to `https://rose-4050.github.io/` and the existing Rose LinkedIn URL. Profile name remains Rose Vuluvabeeti. No credentials, paid services, or account privileges were changed.
