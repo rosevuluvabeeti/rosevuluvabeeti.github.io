@@ -6,7 +6,7 @@ Rose explicitly approved making `Saroja-4050/SarojaVuluvabeeti-` public and usin
 
 - Repository: `Saroja-4050/SarojaVuluvabeeti-`.
 - Branch: `main`.
-- Expected public URL: `https://saroja-4050.github.io/SarojaVuluvabeeti-/`.
+- Public URL: `https://saroja-4050.github.io/SarojaVuluvabeeti-/`.
 - Pages publishing source: GitHub Actions.
 - Workflow: `.github/workflows/deploy-pages.yml`, named **Publish portfolio**.
 - Node: `.nvmrc`, currently 22.
@@ -25,7 +25,11 @@ Rose explicitly approved making `Saroja-4050/SarojaVuluvabeeti-` public and usin
 
 The public repository exposes source and history. The website serves only compiled browser files and approved assets. The retained historical `.env` contains EmailJS client-side service/template identifiers and a public key; it has no private API key and is not used by the replacement site. A targeted check of 218 historical blobs found no private-key/token patterns. Original image files and private research notes were not committed in this replacement.
 
-Deployment result: pending first GitHub Pages release verification.
+Deployment succeeded on November 29, 2026. Source commit: `015b8ccb1a01a6c90100957f12d6b2cd6bf35ef7`. [Successful deployment run](https://github.com/Saroja-4050/SarojaVuluvabeeti-/actions/runs/46312382774).
+
+All 49 hosted files returned HTTP 200 using unauthenticated requests with normal TLS verification. Hosted HTML, CSS, JavaScript, robots.txt, and sitemap.xml match the local production build byte-for-byte. The public page opened without a sign-in. Portrait flipping, VISTA and Quizzer dialogs, reading tabs, mail/social destinations, and a 390px mobile layout were checked. No browser console errors or horizontal overflow were observed.
+
+GitHub emitted a non-blocking upstream Node 20 runtime deprecation annotation for its Pages actions; it ran those actions on Node 24 successfully. The site build itself uses Node 22. Both build and deploy jobs passed.
 
 ## Previous hosting
 

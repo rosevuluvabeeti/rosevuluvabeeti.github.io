@@ -74,8 +74,8 @@ No domain purchase, API keys, runtime services, or paid AI calls are needed. The
 `review/`, `preview.html`, research notes, audit files, and original image folders are local-only and ignored by Git. They do not belong in a hosting upload. The older `preview.html` preserves the previous draft; use `npm run preview` or the deployed URL for the current production design.
 
 
-## Current local design preview
+## Current design
 
-The muted maple theme, centered footer, short bird traces, and latest content corrections are ready for local review. This is the version prepared for GitHub Pages. Run `npm run dev` to review it. Palette and footer rules live in `src/styles/20-maple-preview.css`; the subtle bird treatment is in `21-bird-refinement.css` and `src/js/features/research-flight.js`.
+The muted maple theme, centered footer, short bird traces, and latest content corrections are ready for local review. This version is live on GitHub Pages. Run `npm run dev` to review it. Palette and footer rules live in `src/styles/20-maple-preview.css`; the subtle bird treatment is in `21-bird-refinement.css` and `src/js/features/research-flight.js`.
 
 GitHub Pages required a public repository on the current account plan. Rose explicitly chose that route. See `docs/DEPLOYMENT.md` for deployment status.

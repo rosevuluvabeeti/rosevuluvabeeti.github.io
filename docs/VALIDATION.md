@@ -47,3 +47,7 @@ Desktop and 390px mobile review found no horizontal overflow or heading/doodle o
 Replaced burgundy/pink with muted maple red, pale natural Polaroid borders, and white surfaces. Removed the continuous flight route; three heading birds settle subtly with two short static traces. Reduced-motion preferences disable the settling animation. Updated IEEE, Coders’ Club, and English Club to explicitly say Member. Removed Sai Sudha credits from all bachelor’s cards and dialogs. Alan Hunt remains only on Appétit.
 
 Build and asset checks pass with 44 references and 47 IDs. Desktop at 1460px and mobile at 390px have no horizontal overflow. All three bachelor’s dialogs and MyVictor open, show corrected credits, and close with Escape. No browser console errors. The GitHub Pages origin includes the repository path.
+
+## Published GitHub Pages verification
+
+The first deployment completed successfully from commit `015b8cc`. All 49 published files returned HTTP 200 over HTTPS without authentication. HTML, CSS, JavaScript, robots.txt, and sitemap.xml match the reviewed local output exactly. Public-browser tests confirmed portrait flipping, VISTA and Quizzer dialogs, reading tabs, correct email/social destinations, no broken loaded images, and no console errors. The live layout fits a 390px viewport without horizontal overflow.
