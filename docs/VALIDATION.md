@@ -27,3 +27,10 @@ Dialogs retain Escape-to-close and focus restoration. Reading tabs retain arrow-
 ## Final browser pass
 
 The refined production page was checked at desktop width and 390px mobile width. White resting surfaces were confirmed. VISTA opens with the classroom image and planned-submission section, and Quizzer opens from its picture and retains the reconstruction caption. Clipboard success feedback, cat state changes, reading tabs, and modal focus restoration were checked. No horizontal overflow, clipped project headings, or browser console errors were observed. Education cards remain non-clickable.
+
+
+## Olive refinement release
+
+The bachelor’s introduction was removed and the section now credits Dr. Kasi Viswanath and Sai Sudha Kothacheruvu. All three project cards use labeled interface reconstructions. ID Card Scanner and Code Tutor retain their original screenshots inside native disclosure controls, which were opened during browser checks. Quizzer’s image opens its project dialog.
+
+Warm olive accents, pale olive photo frames, and wavy section boundaries were reviewed at desktop and 390px mobile widths. The footer shows “Thanks for being here” and the new invitation doodle, with both social links visible on mobile. The VISTA subtitle now says “grounded in educational theories.” No horizontal overflow or browser console errors were observed. Static build and asset, anchor, and publication-boundary checks passed with 44 referenced assets and 47 IDs.

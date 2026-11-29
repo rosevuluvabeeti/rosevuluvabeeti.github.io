@@ -1,0 +1,297 @@
+/* Warm olive ink and pale paper, while the page and ordinary cards stay white. */
+:root {
+  --olive: #6b643b;
+  --olive-dark: #4c472c;
+  --muted: #67665b;
+  --line: #dedbca;
+  --wash: #f4f1e4;
+  --paper: #fff;
+  --polaroid-paper: #e9e4c9;
+  --polaroid-edge: #d2cbab;
+  --section-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='18' viewBox='0 0 240 18'%3E%3Cpath d='M0 9C20 3 40 3 60 9S100 15 120 9S160 3 180 9S220 15 240 9' fill='none' stroke='%236b643b' stroke-width='1.25' stroke-linecap='round'/%3E%3C/svg%3E");
+  --divider-sparkle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 22 22'%3E%3Cpath d='M11 2Q11 10 3 11Q11 11 11 20Q11 12 19 11Q11 10 11 2Z' fill='none' stroke='%236b643b' stroke-width='1.25' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+/* Explicit doodle colors cover earlier hard-coded green and badge accents. */
+.card-doodle,
+.leaf-doodle,
+.interest-doodle,
+.chapter-doodle,
+.story-doodle,
+.flip-doodle,
+.footer-doodle,
+.first-year svg,
+.community-project-art,
+.community-clubs svg,
+.role-badge svg,
+.photo-slot svg {
+  stroke: var(--olive);
+}
+
+.little-star,
+.desk-pet,
+.animated-pet,
+.tiny-scribble,
+.role-badge,
+.role-badge.ubai,
+.role-badge.tnp,
+.role-badge.iot,
+.role-badge.gdsc {
+  color: var(--olive);
+}
+
+.role-badge,
+.role-badge.ubai,
+.role-badge.tnp,
+.role-badge.iot,
+.role-badge.gdsc {
+  border-color: var(--line);
+}
+
+.hero-line em::after {
+  border-bottom-color: var(--olive);
+}
+
+.reading-doodle {
+  color: var(--polaroid-paper);
+}
+
+.interest-line span,
+.affiliation-labs span {
+  color: #a39b76;
+}
+
+/* Olive Polaroid paper is limited to the photo frames, not section surfaces. */
+.portrait,
+.coffee-print.interest-print,
+.music-open .interest-print,
+.desk-photos figure {
+  background: var(--polaroid-paper);
+  border: 1px solid var(--polaroid-edge);
+  box-shadow: 0 7px 22px rgb(76 71 44 / 9%), inset 0 1px 0 rgb(255 255 255 / 45%);
+}
+
+.portrait figcaption,
+.interest-print figcaption,
+.desk-photos figcaption,
+.desk-photos figcaption .handwritten {
+  color: var(--olive-dark);
+}
+
+.desk-photos figcaption > span:last-child {
+  color: var(--muted);
+}
+
+/* Replace only chapter boundary lines. Reading rows and card borders stay intact. */
+.affiliation,
+.rabbit-hole,
+.contact-section {
+  position: relative;
+  border-top: 0;
+}
+
+.affiliation::before,
+.rabbit-hole::before,
+.contact-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 18px;
+  background-image: var(--section-wave);
+  background-repeat: repeat-x;
+  background-size: 240px 18px;
+  opacity: .65;
+  pointer-events: none;
+}
+
+.affiliation {
+  padding-top: 34px;
+}
+
+.rabbit-hole {
+  padding-top: 44px;
+}
+
+.contact-section::before {
+  left: 50%;
+  right: auto;
+  width: min(1180px, calc(100% - 96px));
+  transform: translateX(-50%);
+}
+
+.contact-section::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  width: 38px;
+  height: 22px;
+  transform: translateX(-50%);
+  background: var(--paper) var(--divider-sparkle) no-repeat center / 22px 22px;
+  pointer-events: none;
+}
+
+/* The invitation and two arrow branches lead directly to the social links. */
+footer.wrap {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(230px, 320px);
+  align-items: center;
+  gap: 32px;
+  padding-block: 44px;
+}
+
+footer .footer-thanks {
+  width: auto;
+  margin: 0;
+  text-align: center;
+  font: italic 22px/1.4 var(--serif);
+  color: var(--olive-dark);
+}
+
+footer .footer-connect {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+.footer-invitation {
+  max-width: 28ch;
+  font: italic 18px/1.45 var(--serif);
+  color: var(--olive-dark);
+}
+
+.footer-doodle {
+  display: block;
+  width: 200px;
+  max-width: 100%;
+  height: 42px;
+  margin: 5px 0 1px;
+  fill: none;
+  stroke: var(--olive);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+footer .footer-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 200px;
+  max-width: 100%;
+  gap: 28px;
+  font: 14px/1.5 var(--sans);
+}
+
+footer .footer-links a,
+footer .footer-links a:first-child,
+footer .footer-links a:nth-child(2) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  font-size: 14px;
+  color: var(--olive-dark);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+footer .footer-links a:first-child::after {
+  content: none;
+}
+
+footer .footer-links a:hover,
+footer .footer-links a:focus-visible {
+  border-bottom-color: var(--olive);
+}
+
+/* Restore the native disclosure marker and keyboard behavior for original images. */
+details.original-interface {
+  margin-top: 28px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+details.original-interface > summary {
+  display: list-item;
+  list-style: disclosure-closed;
+  padding: 16px 4px;
+  font: 16px/1.6 var(--sans);
+  color: var(--olive-dark);
+}
+
+details.original-interface[open] > summary {
+  list-style-type: disclosure-open;
+}
+
+details.original-interface > summary::marker {
+  color: var(--olive);
+}
+
+details.original-interface > summary::-webkit-details-marker {
+  display: inline;
+  color: var(--olive);
+}
+
+details.original-interface > summary::after {
+  content: none;
+}
+
+@media (min-width: 1450px) {
+  .contact-section::before {
+    width: min(1230px, calc(100% - 120px));
+  }
+}
+
+@media (max-width: 1050px) {
+  .contact-section::before {
+    width: calc(100% - 64px);
+  }
+}
+
+@media (max-width: 760px) {
+  .contact-section::before {
+    width: calc(100% - 40px);
+  }
+
+  footer.wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding-block: 36px 42px;
+  }
+
+  footer .footer-thanks {
+    order: initial;
+    width: auto;
+    font-size: 21px;
+  }
+
+  footer .footer-connect {
+    width: min(100%, 300px);
+  }
+}
+
+/* A small movement follows focus or hover; decorative dividers remain still. */
+.footer-doodle { transition: transform .35s ease; transform-origin: center top; }
+.footer-connect:hover .footer-doodle,
+.footer-connect:focus-within .footer-doodle { transform: rotate(-3deg) translateY(2px); }
+
+/* Respect the visitor’s motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  .footer-doodle,
+  .affiliation::before,
+  .rabbit-hole::before,
+  .contact-section::before,
+  .contact-section::after {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
+}

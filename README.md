@@ -33,7 +33,8 @@ Open the local address printed by the preview command. It binds only to `127.0.0
 | Album links and interest layout | `src/partials/interests.html` |
 | Email and social links | `src/partials/contact.html`, `footer.html` |
 | Colors and font families | `src/styles/00-tokens.css` |
-| Final surface/spacing/motion refinements | `src/styles/17-production-polish.css` |
+| Surface, spacing, and motion refinements | `src/styles/17-production-polish.css` |
+| Warm olive palette, Polaroid frames, wavy dividers, footer | `src/styles/18-olive-refinements.css` |
 | Fonts, layout, all other styles | `src/styles/` in the order listed in `order.json` |
 | Interactive behavior | `src/js/features/` |
 | Photos, project pictures, music artwork | `public/assets/photos/`, `projects/`, `music/` |
@@ -52,7 +53,7 @@ The existing layout, crops, and colors are controlled by CSS. Large photographs 
 
 Original images remain in the local `source-assets/originals/` folder and are ignored by Git. Production images are committed so another checkout can build without those originals. To regenerate existing optimized photos, restore the originals to that local folder and run `npm run optimize:images`, then build and check. To add a new ready-to-use image, place it in the appropriate `public/assets/` folder and reference that path in the relevant partial or content file.
 
-Quizzer’s image is a labeled interface reconstruction, not a historical screenshot. Its editable mockup is `design/quizzer-concept.html` and is not deployed.
+The bachelor’s project images are labeled interface reconstructions. The original ID Card Scanner and Code Tutor screenshots remain available through “See the original interface” inside their project dialogs. Editable mockups are in `design/id-scanner-concept.html`, `design/code-tutor-concept.html`, and `design/quizzer-concept.html`, with shared styles in `design/project-concepts.css`. The design source files are not deployed.
 
 ## Publish updates
 
