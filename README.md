@@ -39,6 +39,8 @@ Open the local address printed by the preview command. It binds only to `127.0.0
 | Muted maple palette and centered footer | `src/styles/20-maple-preview.css` |
 | Short bird trails and landing animation styles | `src/styles/21-bird-refinement.css` |
 | Subtle bird landing on entry, hover, and focus | `src/js/features/research-flight.js` |
+| Matching section notes and paper/course/talk doodles | `src/styles/22-section-notes.css`, `src/partials/reading-shelf.html` |
+| Portrait order, classroom front, and team image layout | `src/partials/hero.html`, `src/partials/research-vista.html`, `src/styles/23-photo-views.css` |
 | Fonts, layout, all other styles | `src/styles/` in the order listed in `order.json` |
 | Interactive behavior | `src/js/features/` |
 | Photos, project pictures, music artwork | `public/assets/photos/`, `projects/`, `music/` |

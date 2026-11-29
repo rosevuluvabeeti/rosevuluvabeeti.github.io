@@ -1,0 +1,18 @@
+/* Keep each portrait crop attached to its photo after reversing the flip. */
+.portrait-front img { object-position: 50% 47%; }
+.portrait-back img { object-position: 50% 50%; }
+
+/* The classroom and team views show the whole image without cropping. */
+.vista-project .image-button img {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: contain;
+  background: var(--paper);
+}
+.vista-team-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.vista-project .submission-plan { font-size: 12px; }

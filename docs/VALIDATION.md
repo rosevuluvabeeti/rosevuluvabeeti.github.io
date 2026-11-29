@@ -51,3 +51,9 @@ Build and asset checks pass with 44 references and 47 IDs. Desktop at 1460px and
 ## Published GitHub Pages verification
 
 The first deployment completed successfully from commit `015b8cc`. All 49 published files returned HTTP 200 over HTTPS without authentication. HTML, CSS, JavaScript, robots.txt, and sitemap.xml match the reviewed local output exactly. Public-browser tests confirmed portrait flipping, VISTA and Quizzer dialogs, reading tabs, correct email/social destinations, no broken loaded images, and no console errors. The live layout fits a 390px viewport without horizontal overflow.
+
+## Photo and section-note update
+
+The poster-wall photograph appears first and flips to the UB event photograph. Flip labels match the visible side. VISTA uses the virtual classroom screenshot first and opens an uncropped team photograph through a separate Meet the team dialog. The visible publication label remains a planned submission to npj Science of Learning, not an acceptance.
+
+Learning, practice, and workspaces share an italic 18px note and a small decorative drawing. Papers, Courses, and Talks switch their corresponding doodle when selected, including arrow-key navigation. Desktop and 390px mobile checks passed without horizontal overflow or console errors. The team dialog opens and closes with Escape, with its full image contained at both widths. Spotify remains unchanged.

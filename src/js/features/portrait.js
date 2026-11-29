@@ -6,8 +6,8 @@ export function initPortrait() {
     portraitFlip.setAttribute(
       "aria-label",
       flipped
-        ? "Flip portrait back to the university photo"
-        : "Flip portrait to see the other side",
+        ? "Flip portrait back to the poster-wall photo"
+        : "Flip portrait to the University at Buffalo photo",
     );
     portraitFlip
       .querySelector(".portrait-front")

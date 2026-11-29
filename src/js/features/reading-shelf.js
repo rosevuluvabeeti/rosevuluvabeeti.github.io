@@ -26,6 +26,9 @@ function selectShelf(button) {
     peer.tabIndex = selected ? 0 : -1;
   });
   const category = button.dataset.shelf;
+  document.querySelectorAll("[data-shelf-doodle]").forEach((doodle) => {
+    doodle.toggleAttribute("hidden", doodle.dataset.shelfDoodle !== category);
+  });
   document.getElementById("reading-title").innerHTML =
     shelfCopy[category].title;
   document.getElementById("shelf-description").innerHTML =
