@@ -36,3 +36,9 @@ GitHub emitted a non-blocking upstream Node 20 runtime deprecation annotation fo
 GitHub first rejected Pages while the repository was private because the account plan did not support it. The repository had no Actions workflows or runs at the audit. The old Sites preview was hosted at `https://rose-vuluvabeeti.sandy-elm-3049.chatgpt.site`; it is not the canonical website and does not receive GitHub Pages updates. `.openai/hosting.json` is retained as a record of that preview.
 
 References: [GitHub Pages availability](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages), [custom deployment workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+## Photo and note update
+
+The photo and illustrated-note update deployed successfully from `70dc2083ab627b352cc056ef662777b3211e7fd3`: [deployment run](https://github.com/Saroja-4050/SarojaVuluvabeeti-/actions/runs/46313799919). The public browser shows the poster-wall portrait first, the classroom screenshot, the separate team view, and matching italic notes.
+
+Rose authorized changing the GitHub account name to `rose-4050` and removing the old name from the website URL. The desired root site is `https://rose-4050.github.io/`, using a repository named `rose-4050.github.io`. The account rename requires GitHub browser sign-in and has not been performed yet. After successful rename, update owner links, canonical origin, repository name, remote, and Pages metadata, then redeploy and verify the new URL.
