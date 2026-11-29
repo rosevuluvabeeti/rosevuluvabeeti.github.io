@@ -57,3 +57,9 @@ The first deployment completed successfully from commit `015b8cc`. All 49 publis
 The poster-wall photograph appears first and flips to the UB event photograph. Flip labels match the visible side. VISTA uses the virtual classroom screenshot first and opens an uncropped team photograph through a separate Meet the team dialog. The visible publication label remains a planned submission to npj Science of Learning, not an acceptance.
 
 Learning, practice, and workspaces share an italic 18px note and a small decorative drawing. Papers, Courses, and Talks switch their corresponding doodle when selected, including arrow-key navigation. Desktop and 390px mobile checks passed without horizontal overflow or console errors. The team dialog opens and closes with Escape, with its full image contained at both widths. Spotify remains unchanged.
+
+## Rose identity and final personal details
+
+GitHub confirmed the username `rose-4050`; the repository and local remote now use `rose-4050/rose-4050.github.io`. The canonical origin and portfolio GitHub links use Rose’s new identity. Cat captions cycle through “Purr…”, “Stretchy stretch.”, and “Yum.” The footer includes a small maple-colored butterfly. Reading and life headings and the golden-skies/fall text match Rose’s latest edits.
+
+Local build, assets, anchors, and publication checks pass. Desktop and 390px mobile layouts fit without overflow. Cat states and interest selections were exercised in the browser; no console errors were observed. The longer research heading wraps naturally on mobile.

@@ -18,14 +18,14 @@ export const interests = {
     alt: "Rose’s photograph of a golden evening sky above silhouetted trees",
     caption: "A good reason to look up.",
     kicker: "Chasing after golden skies.",
-    copy: "A current obsession. Catching that last bit of light, then finding one more reason to stay outside.",
+    copy: "I love how the day ends in golden light. A good reason to pause, look up, and stay outside a little longer.",
   },
   fall: {
     image: "assets/photos/fall-walk.webp",
     alt: "Rose’s photograph of a tree-lined path with autumn leaves",
     caption: "A soft spot for this time of year.",
     kicker: "Fall is the best season.",
-    copy: "The colors, the air, the excuse to take the long way home. Fall and golden skies are my current obsessions.",
+    copy: "The colors, the crisp air, the crunch of leaves underfoot. An excuse to take the long way home.",
   },
 };
 export const skies = {

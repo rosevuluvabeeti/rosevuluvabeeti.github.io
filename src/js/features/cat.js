@@ -1,8 +1,8 @@
 const petPoses = ["purr", "stretch", "lick"];
 const petMessages = {
-  purr: "Purring. A very positive review.",
-  stretch: "Stretching. Thinking is hard work.",
-  lick: "Licking a paw. A little revision.",
+  purr: "Purr…",
+  stretch: "Stretchy stretch.",
+  lick: "Yum.",
 };
 function setPetPose(pose) {
   document.getElementById("pet").dataset.pose = pose;

@@ -1,0 +1,13 @@
+/* A small handwritten thank-you, with the same maple linework. */
+footer .footer-thanks { display: flex; justify-content: center; align-items: center; gap: 10px; }
+.thanks-butterfly { width: 48px; height: 44px; flex: 0 0 48px; fill: none; stroke: var(--olive); stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; transform: rotate(-9deg); }
+.thanks-wings { transform-box: fill-box; transform-origin: center; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .thanks-wings { transition: transform .4s ease; }
+  .footer-thanks:hover .thanks-wings { transform: scaleX(.83) rotate(4deg); }
+}
+@media (max-width: 760px) {
+  footer .footer-thanks { gap: 7px; }
+  .thanks-butterfly { width: 36px; height: 36px; flex-basis: 36px; }
+}
+@media (prefers-reduced-motion: reduce) { .thanks-wings { transition: none; } }

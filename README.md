@@ -41,6 +41,7 @@ Open the local address printed by the preview command. It binds only to `127.0.0
 | Subtle bird landing on entry, hover, and focus | `src/js/features/research-flight.js` |
 | Matching section notes and paper/course/talk doodles | `src/styles/22-section-notes.css`, `src/partials/reading-shelf.html` |
 | Portrait order, classroom front, and team image layout | `src/partials/hero.html`, `src/partials/research-vista.html`, `src/styles/23-photo-views.css` |
+| Cat captions, hobbies, and thank-you butterfly | `src/js/features/cat.js`, `src/js/content/interests.js`, `src/partials/footer.html`, `src/styles/24-personal-details.css` |
 | Fonts, layout, all other styles | `src/styles/` in the order listed in `order.json` |
 | Interactive behavior | `src/js/features/` |
 | Photos, project pictures, music artwork | `public/assets/photos/`, `projects/`, `music/` |
@@ -63,11 +64,11 @@ The bachelor’s project images are labeled interface reconstructions. The origi
 
 ## Publish updates
 
-Website: [Rose’s portfolio](https://saroja-4050.github.io/SarojaVuluvabeeti-/).
+Website: [Rose’s portfolio](https://rose-4050.github.io/).
 
-Push website changes to `main` in `Saroja-4050/SarojaVuluvabeeti-`. The **Publish portfolio** GitHub Actions workflow installs pinned dependencies, builds the website, checks assets and content boundaries, and deploys `dist/` to GitHub Pages. Documentation-only changes do not trigger a new deployment. You can also run the workflow manually from the repository’s Actions tab.
+Push website changes to `main` in `rose-4050/rose-4050.github.io`. The **Publish portfolio** GitHub Actions workflow installs pinned dependencies, builds the website, checks assets and content boundaries, and deploys `dist/` to GitHub Pages. Documentation-only changes do not trigger a new deployment. You can also run the workflow manually from the repository’s Actions tab.
 
-Run `npm run build` and `npm run check` locally and review the preview before pushing. The workflow is in `.github/workflows/deploy-pages.yml`. The canonical URL is in `config/site.json`; keep the repository path in that URL. Assets use relative paths so they work on GitHub Pages.
+Run `npm run build` and `npm run check` locally and review the preview before pushing. The workflow is in `.github/workflows/deploy-pages.yml`. The canonical URL is in `config/site.json`; the portfolio now uses the root address with no repository path. Assets use relative paths so they work on GitHub Pages.
 
 No domain purchase, API keys, runtime services, or paid AI calls are needed. The source repository is public by Rose’s explicit choice. Old portfolio history is retained for rollback. `.openai/hosting.json` identifies the earlier Sites preview and is not used by GitHub Pages. See `docs/DEPLOYMENT.md` for the deployment record.
 

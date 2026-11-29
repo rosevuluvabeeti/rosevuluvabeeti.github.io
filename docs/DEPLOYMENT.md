@@ -1,12 +1,12 @@
 # GitHub Pages deployment
 
-Rose explicitly approved making `Saroja-4050/SarojaVuluvabeeti-` public and using free GitHub Pages on November 29, 2026. This supersedes the earlier private-repository requirement and deployment hold. No domain or paid plan is needed.
+Rose explicitly approved making `rose-4050/rose-4050.github.io` public and using free GitHub Pages on November 29, 2026. This supersedes the earlier private-repository requirement and deployment hold. No domain or paid plan is needed.
 
 ## Configuration
 
-- Repository: `Saroja-4050/SarojaVuluvabeeti-`.
+- Repository: `rose-4050/rose-4050.github.io`.
 - Branch: `main`.
-- Public URL: `https://saroja-4050.github.io/SarojaVuluvabeeti-/`.
+- Public URL: `https://rose-4050.github.io/`.
 - Pages publishing source: GitHub Actions.
 - Workflow: `.github/workflows/deploy-pages.yml`, named **Publish portfolio**.
 - Node: `.nvmrc`, currently 22.
@@ -25,7 +25,7 @@ Rose explicitly approved making `Saroja-4050/SarojaVuluvabeeti-` public and usin
 
 The public repository exposes source and history. The website serves only compiled browser files and approved assets. The retained historical `.env` contains EmailJS client-side service/template identifiers and a public key; it has no private API key and is not used by the replacement site. A targeted check of 218 historical blobs found no private-key/token patterns. Original image files and private research notes were not committed in this replacement.
 
-Deployment succeeded on November 29, 2026. Source commit: `015b8ccb1a01a6c90100957f12d6b2cd6bf35ef7`. [Successful deployment run](https://github.com/Saroja-4050/SarojaVuluvabeeti-/actions/runs/46312382774).
+Deployment succeeded on November 29, 2026. Source commit: `015b8ccb1a01a6c90100957f12d6b2cd6bf35ef7`. [Successful deployment run](https://github.com/rose-4050/rose-4050.github.io/actions/runs/46312382774).
 
 All 49 hosted files returned HTTP 200 using unauthenticated requests with normal TLS verification. Hosted HTML, CSS, JavaScript, robots.txt, and sitemap.xml match the local production build byte-for-byte. The public page opened without a sign-in. Portrait flipping, VISTA and Quizzer dialogs, reading tabs, mail/social destinations, and a 390px mobile layout were checked. No browser console errors or horizontal overflow were observed.
 
@@ -39,6 +39,8 @@ References: [GitHub Pages availability](https://docs.github.com/en/pages/getting
 
 ## Photo and note update
 
-The photo and illustrated-note update deployed successfully from `70dc2083ab627b352cc056ef662777b3211e7fd3`: [deployment run](https://github.com/Saroja-4050/SarojaVuluvabeeti-/actions/runs/46313799919). The public browser shows the poster-wall portrait first, the classroom screenshot, the separate team view, and matching italic notes.
+The photo and illustrated-note update deployed successfully from `70dc2083ab627b352cc056ef662777b3211e7fd3`: [deployment run](https://github.com/rose-4050/rose-4050.github.io/actions/runs/46313799919). The public browser shows the poster-wall portrait first, the classroom screenshot, the separate team view, and matching italic notes.
 
-Rose authorized changing the GitHub account name to `rose-4050` and removing the old name from the website URL. The desired root site is `https://rose-4050.github.io/`, using a repository named `rose-4050.github.io`. The account rename requires GitHub browser sign-in and has not been performed yet. After successful rename, update owner links, canonical origin, repository name, remote, and Pages metadata, then redeploy and verify the new URL.
+GitHub confirmed the account rename to `rose-4050` on November 29, 2026. The portfolio repository was renamed to `rose-4050.github.io`, its local remote now uses the new owner and name, and the configured public origin is `https://rose-4050.github.io`. GitHub profile and project links in the website use the new owner. GitHub does not redirect old profile or Pages URLs after an account rename, so share the new root URL from now on.
+
+The final identity update and personal-copy changes are awaiting deployment verification.
