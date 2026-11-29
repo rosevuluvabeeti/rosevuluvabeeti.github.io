@@ -1,0 +1,112 @@
+/* Revision 8: research invitation, original project media{
+  gap:70px;
+  align-items:center
+}
+
+.chapter-context {
+  max-width:440px
+}
+
+.chapter-context .mentor-line {
+  margin-top:16px
+}
+
+.community-projects .masters-heading p {
+  max-width:440px
+}
+
+.community-project-grid .project-shot {
+  display:block;
+  width:100%;
+  aspect-ratio:1.55;
+  padding:0;
+  background:#edf0e6;
+  border:1px solid #e0e5d7;
+  border-radius:4px;
+  overflow:hidden;
+  margin-bottom:24px
+}
+
+.project-shot img {
+  width:100%;
+  height:100%;
+  object-fit:contain
+}
+
+.community-project-grid .project-shot:hover {
+  box-shadow:0 4px 15px #34431e18
+}
+
+.reading-heading #shelf-description em {
+  font-size:1.15em
+}
+
+.reading-heading #shelf-description strong {
+  font-weight:500;
+  color:var(--olive-dark)
+}
+
+.workspace-dialog {
+  width:min(1250px,calc(100% - 30px))
+}
+
+.workspace-dialog .workspace-full {
+  width:100%;
+  height:auto;
+  max-height:calc(88dvh - 170px);
+  object-fit:contain;
+  object-position:center
+}
+
+.workspace-dialog p {
+  margin-bottom:12px
+}
+
+.workspace-dialog h2 {
+  margin-bottom:12px
+}
+
+.workspace-dialog .workspace-full {
+  background:#f5f6f0
+}
+
+.project-figure figcaption {
+  font-size:13px;
+  color:var(--muted)
+}
+
+@media(max-width:760px) {
+  .masters-heading h3 {
+    font-size:32px
+  }
+  .chapter-context {
+    max-width:none
+  }
+  .workspace-dialog .workspace-full {
+    max-height:calc(88dvh - 160px)
+  }
+  .community-project-grid .project-shot {
+    aspect-ratio:1.5
+  }
+}
+
+.professional-note {
+  font-size:14px;
+  color:var(--muted);
+  margin:28px 0 0
+}
+
+.professional-note a {
+  color:var(--olive-dark)
+}
+
+.community-project-grid .community-project-art {
+  height:auto;
+  aspect-ratio:1.55
+}
+
+@media(max-width:760px) {
+  .community-project-grid .community-project-art {
+    aspect-ratio:1.5
+  }
+}

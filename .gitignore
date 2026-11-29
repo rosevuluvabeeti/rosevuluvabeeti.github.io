@@ -1,23 +1,18 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
-
-# testing
-/coverage
-
-# production
-/build
-
-# misc
 .DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+*.log
+.env*
+node_modules/
+dist/
+source-assets/originals/
+preview.html
+preview-production.html
+build_preview.py
+content-notes.md
+bachelor-project-findings.txt
+link-audit-*.md
+link-audit-*.json
+*-preview.jpg
+review/
+.openai/local/
+*.tar.gz
+*.zip

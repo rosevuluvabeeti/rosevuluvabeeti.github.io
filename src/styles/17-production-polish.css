@@ -1,0 +1,251 @@
+/* White resting surfaces, with olive reserved for type and interaction feedback. */
+.story-section,
+.contact-section,
+.reading-note,
+.portrait,
+.image-button,
+.project-visual,
+.poster-preview img,
+.community-project-grid article,
+.community-project-grid .project-shot,
+.community-project-grid .community-project-art,
+.path-card,
+.practice-grid .institute-card,
+.interest-print,
+.music-open .interest-print,
+.desk-photos figure,
+.workspace-dialog .workspace-full,
+.mini-camera,
+.role-badge,
+.role-badge.ubai,
+.role-badge.tnp,
+.role-badge.iot,
+.role-badge.gdsc,
+dialog,
+.close-dialog {
+  background-color: var(--paper);
+  background-image: none;
+}
+.reading-note {
+  box-shadow: 0 8px 26px rgb(37 44 33 / 5%);
+}
+
+dialog::backdrop {
+  background: rgb(24 24 24 / 42%);
+}
+
+.close-dialog {
+  border: 1px solid var(--line);
+}
+
+.close-dialog:hover,
+.close-dialog:focus-visible {
+  background: var(--wash);
+}
+
+/* Keep section and card text in the existing serif/sans family pairing. */
+.masters-heading h3,
+.path-heading h3,
+.masters-list h4,
+.community-project-grid h4,
+.path-card h4,
+.practice-grid .path-card h4,
+.path-card h4 em {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.masters-list p,
+.community-project-grid p,
+.path-card .card-story,
+.project-copy p:not(.project-subtitle):not(.eyebrow),
+.reading-note #reading-description,
+dialog p,
+dialog li {
+  font-family: var(--sans);
+  line-height: 1.75;
+}
+
+/* Give each chapter and its content a little more room to settle. */
+.section-intro,
+.story-intro {
+  margin-bottom: clamp(48px, 5vw, 68px);
+}
+
+.story-section {
+  padding-block: clamp(64px, 7vw, 104px);
+}
+
+.path-heading {
+  margin-bottom: 32px;
+}
+
+.path-chapter + .path-chapter,
+.workspace-pair {
+  margin-top: 80px;
+}
+
+.masters-list,
+.community-project-grid {
+  gap: 28px;
+  margin-top: 38px;
+}
+
+.masters-list article,
+.masters-list article + article,
+.community-project-grid article {
+  padding: clamp(24px, 2.4vw, 30px);
+}
+
+.masters-list h4,
+.community-project-grid h4 {
+  margin-block: 14px 18px;
+}
+
+.masters-list .project-links,
+.community-project-grid .project-links {
+  padding-top: 6px;
+  row-gap: 14px;
+}
+
+.path-card,
+.education-grid > .path-card {
+  padding: clamp(25px, 2.4vw, 30px);
+}
+
+.path-card .card-story {
+  max-width: 62ch;
+}
+
+.contact-section {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(64px, 7vw, 96px);
+}
+
+dialog p,
+dialog li {
+  font-size: 16px;
+}
+
+dialog h3 {
+  margin-top: 34px;
+}
+
+/* The chapter doodle is decoration, not a third column in the heading row. */
+.masters-heading {
+  position: relative;
+  padding-top: 18px;
+}
+
+.chapter-doodle {
+  position: absolute;
+  top: -55px;
+  right: 12px;
+  width: 80px;
+  height: 65px;
+  fill: none;
+  stroke: var(--olive);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.project-copy .project-topic {
+  margin: 0 0 24px;
+  font-family: var(--sans);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Enlarge only the scanner card crop; the full-image dialog stays unchanged. */
+.community-project-grid .project-shot--scanner {
+  overflow: hidden;
+}
+
+.project-shot--scanner img {
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.2);
+}
+
+/* Doodle movement belongs to decoration, not to the non-clickable story cards. */
+.card-doodle,
+.little-star,
+.chapter-doodle {
+  transform-origin: center;
+  transition: transform 260ms ease;
+}
+
+.little-star {
+  display: inline-block;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .path-card:hover .card-doodle {
+    transform: translateY(-3px) rotate(-2deg);
+  }
+
+  .margin-note:hover .little-star {
+    transform: rotate(12deg) scale(1.04);
+  }
+
+  .masters-heading:hover .chapter-doodle {
+    transform: translateY(-2px) rotate(7deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .path-card:focus-within .card-doodle {
+    transform: translateY(-3px) rotate(-2deg);
+  }
+}
+
+@media (max-width: 760px) {
+  .masters-list,
+  .community-project-grid {
+    gap: 24px;
+    margin-top: 30px;
+  }
+
+  .masters-list article,
+  .masters-list article + article,
+  .community-project-grid article,
+  .path-card,
+  .education-grid > .path-card {
+    padding: 24px;
+  }
+
+  .path-heading {
+    margin-bottom: 26px;
+  }
+
+  .workspace-pair {
+    margin-top: 60px;
+  }
+
+  .masters-heading {
+    padding-top: 10px;
+  }
+
+  .chapter-doodle {
+    width: 58px;
+    height: 48px;
+    top: -48px;
+    right: 4px;
+  }
+
+  .project-copy .project-topic {
+    margin-bottom: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-doodle,
+  .little-star,
+  .chapter-doodle {
+    transition: none;
+    animation: none;
+  }
+}

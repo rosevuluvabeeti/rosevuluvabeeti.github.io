@@ -1,0 +1,81 @@
+/* Project cards and private research invitation. */
+.community-projects {
+  margin-top:75px
+}
+
+.community-projects .masters-heading {
+  margin-top:0
+}
+
+.community-project-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:25px;
+  margin-top:30px
+}
+
+.community-project-grid article {
+  padding:23px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  display:flex;
+  flex-direction:column;
+  background:#fcfdf9
+}
+
+.community-project-art {
+  width:100%;
+  height:150px;
+  fill:none;
+  stroke:#68734d;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  margin-bottom:24px;
+  background:#f0f3e9;
+  border-radius:3px
+}
+
+.community-project-grid h4 {
+  font:29px/1.3 var(--serif);
+  margin:13px 0
+}
+
+.community-project-grid p {
+  font-size:16px;
+  line-height:1.65;
+  margin-bottom:20px
+}
+
+.community-project-grid .project-links {
+  margin-top:auto
+}
+
+.community-project-grid .project-type {
+  font-size:12px;
+  line-height:1.7
+}
+
+.community-projects .eyebrow {
+  font-size:12px;
+  margin-bottom:15px
+}
+
+@media(max-width:760px) {
+  .community-projects {
+    margin-top:55px
+  }
+  .community-project-grid {
+    grid-template-columns:1fr;
+    gap:20px
+  }
+  .community-project-grid article {
+    padding:23px
+  }
+  .community-project-art {
+    height:140px
+  }
+  .community-project-grid h4 {
+    font-size:29px
+  }
+}

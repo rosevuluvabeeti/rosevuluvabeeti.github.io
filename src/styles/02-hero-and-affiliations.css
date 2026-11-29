@@ -1,0 +1,152 @@
+.hero {
+  display:grid;
+  grid-template-columns:1.35fr .65fr;
+  column-gap:85px;
+  padding-top:47px
+}
+
+.hero-copy .eyebrow {
+  margin-bottom:8px
+}
+
+h1 {
+  font:400 clamp(30px,3.3vw,45px)/1.2 var(--serif);
+  letter-spacing:-.03em
+}
+
+.name-dot {
+  color:var(--olive)
+}
+
+.hero-line {
+  font:400 clamp(58px,6.2vw,83px)/1.07 var(--serif);
+  letter-spacing:-.055em;
+  margin:27px 0 28px
+}
+
+.hero-line em {
+  position:relative;
+  white-space:nowrap
+}
+
+.hero-line em:after {
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:100%;
+  height:6px;
+  border-bottom:1px solid #89986a;
+  border-radius:50%;
+  transform:rotate(-2deg)
+}
+
+.hero-intro {
+  font-size:17px;
+  max-width:590px
+}
+
+.interest-line {
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.9;
+  margin:25px 0
+}
+
+.interest-line span {
+  margin:0 8px;
+  color:#929c7b
+}
+
+.text-link {
+  display:inline-block;
+  background:none;
+  padding:0;
+  border:0;
+  border-bottom:1px solid var(--olive);
+  color:var(--olive-dark);
+  text-decoration:none;
+  font-size:14px;
+  line-height:1.7
+}
+
+.text-link:hover {
+  color:var(--olive);
+  border-color:transparent
+}
+
+.hero-aside {
+  padding-top:40px
+}
+
+.portrait {
+  margin:0;
+  transform:rotate(3deg);
+  background:var(--wash);
+  padding:14px 14px 0;
+  box-shadow:0 8px 30px #25321c09;
+  border:1px solid #e8ecdf;
+  max-width:310px
+}
+
+.portrait img {
+  height:330px;
+  width:100%;
+  object-fit:cover;
+  object-position:50% 60%;
+  filter:saturate(.8)
+}
+
+.portrait figcaption {
+  font:italic 16px/1.4 var(--serif);
+  padding:17px 2px 20px;
+  text-align:center;
+  color:var(--olive-dark)
+}
+
+.margin-note {
+  display:flex;
+  gap:15px;
+  margin:42px 0 0 28px;
+  color:var(--olive)
+}
+
+.margin-note p {
+  font:italic 19px/1.45 var(--serif)
+}
+
+.little-star {
+  font-size:40px;
+  line-height:1.5
+}
+
+.affiliation {
+  grid-column:1/-1;
+  border-top:1px solid var(--line);
+  margin-top:65px;
+  padding:25px 0;
+  display:flex;
+  gap:30px;
+  font-size:13px;
+  color:var(--muted)
+}
+
+.affiliation>span {
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  font-size:11px;
+  padding-top:3px
+}
+
+.affiliation p {
+  margin:0
+}
+
+.affiliation a {
+  text-decoration:none;
+  color:var(--olive-dark)
+}
+
+.affiliation a:hover {
+  text-decoration:underline
+}

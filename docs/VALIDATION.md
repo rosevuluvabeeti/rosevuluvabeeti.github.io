@@ -1,0 +1,29 @@
+# Validation record
+
+Checked November 29, 2026.
+
+## Source and behavior
+
+The initial modular refactor preserved all 578 CSS rules in order and passed 88 DOM behavior comparisons, including dialog triggers, reading filters and keyboard navigation, portrait flipping, interests, cat states, and clipboard fallback. Desktop introduction screenshots matched pixel-for-pixel after accounting for the approved preview-banner removal. Mobile geometry matched before subsequent, explicitly requested white-surface and spacing refinements.
+
+The later content changes remove VISTA dates, replace its group photo with the classroom view, simplify section introductions, and add a labeled Quizzer interface reconstruction. These are intentional revisions requested by Rose, not optimization effects.
+
+## Links
+
+57 external destinations were checked: 52 were reachable, five limited automated access or required sign-in, and none returned a confirmed missing-page result. Six internal anchors and four mail links validated. The restricted destinations are two ACM papers, Yale MUSI 112, Canva, and Rose’s LinkedIn. Their destinations were independently identified in earlier checks.
+
+Mail links open the visitor’s configured email application. No email was sent during testing. The clipboard action has a visible manual-copy fallback when browser permissions prevent copying.
+
+## Assets and publication
+
+Only images actually referenced by the site and their responsive variants are included in the deployed folder. The VISTA group photograph is not published. No source maps, image originals, Git metadata, review reports, or credentials are served. Published image files were checked for GPS EXIF metadata; none contained it.
+
+Quizzer’s screenshot is explicitly labeled as an interface reconstruction. It does not claim to be an original historical screenshot or a running assessment service.
+
+## Accessibility
+
+Dialogs retain Escape-to-close and focus restoration. Reading tabs retain arrow-key navigation. Images have descriptions; decorative SVGs are hidden from assistive technology. New doodle motion respects reduced-motion preferences. Local browser checks are not a substitute for a study with users or a formal accessibility certification.
+
+## Final browser pass
+
+The refined production page was checked at desktop width and 390px mobile width. White resting surfaces were confirmed. VISTA opens with the classroom image and planned-submission section, and Quizzer opens from its picture and retains the reconstruction caption. Clipboard success feedback, cat state changes, reading tabs, and modal focus restoration were checked. No horizontal overflow, clipped project headings, or browser console errors were observed. Education cards remain non-clickable.

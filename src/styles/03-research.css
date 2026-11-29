@@ -1,0 +1,263 @@
+.research {
+  padding-top:90px
+}
+
+.section-intro {
+  max-width:720px;
+  margin-bottom:60px
+}
+
+.section-intro>p:last-child {
+  max-width:570px;
+  margin-top:25px
+}
+
+.vista-project {
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  gap:65px;
+  align-items:center
+}
+
+.image-button {
+  background:#e9eee3;
+  border-radius:7px;
+  overflow:hidden;
+  padding:0;
+  text-align:left;
+  box-shadow:0 10px 35px #24321a08;
+  transition:transform .25s ease
+}
+
+.image-button:hover {
+  transform:translateY(-4px)
+}
+
+.image-button img {
+  width:100%;
+  height:355px;
+  object-fit:cover;
+  object-position:center
+}
+
+.image-caption {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:19px 22px;
+  font-size:12px;
+  color:var(--olive-dark)
+}
+
+.image-caption>span {
+  border-bottom:1px solid #7b885c
+}
+
+.project-copy h3 {
+  font:400 40px/1.2 var(--serif);
+  margin-bottom:16px
+}
+
+.project-copy p {
+  font-size:15px
+}
+
+.project-copy .eyebrow {
+  font-size:11px
+}
+
+.project-copy .project-subtitle {
+  font:400 27px/1.3 var(--serif);
+  letter-spacing:-.025em
+}
+
+.role-line {
+  color:var(--muted);
+  font-size:12px!important;
+  line-height:1.8
+}
+
+.funding-note {
+  font-size:12px!important;
+  color:var(--muted);
+  margin-top:27px;
+  margin-bottom:0;
+  line-height:1.7
+}
+
+.sketch-top {
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  align-items:center
+}
+
+.handwritten {
+  font:italic 19px/1.4 var(--serif);
+  color:var(--olive)
+}
+
+.sketch-status {
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  color:var(--muted)
+}
+
+.thought-note {
+  position:relative;
+  background:#fff;
+  padding:22px 32px;
+  width:205px;
+  margin:24px auto 0;
+  transform:rotate(-5deg);
+  box-shadow:3px 7px 0 #dae0cb;
+  font:27px/1.25 var(--serif)
+}
+
+.tiny-scribble {
+  display:block;
+  color:#9cab7d;
+  font-size:28px;
+  line-height:.9;
+  margin-top:9px
+}
+
+.sketch-thread {
+  width:1px;
+  height:32px;
+  background:#94a07c;
+  margin:auto;
+  transform:rotate(5deg)
+}
+
+.context-tabs {
+  display:flex;
+  justify-content:center;
+  gap:7px;
+  transform:rotate(-1deg)
+}
+
+.context-tabs button {
+  background:transparent;
+  border:1px solid #cbd3b9;
+  border-radius:20px;
+  padding:7px 11px;
+  font-size:11px;
+  color:var(--olive-dark);
+  white-space:nowrap
+}
+
+.context-tabs button[aria-pressed=true] {
+  background:var(--olive);
+  border-color:var(--olive);
+  color:#fff
+}
+
+.sketch-question {
+  min-height:68px;
+  text-align:center;
+  font:20px/1.45 var(--serif);
+  margin:20px 10px 18px
+}
+
+.sketch-foot {
+  display:block;
+  text-align:center;
+  font-size:10px;
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:.12em
+}
+
+.masters-heading {
+  margin-top:110px;
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  gap:50px
+}
+
+.masters-heading h3 {
+  font:36px/1.2 var(--serif)
+}
+
+.masters-heading p {
+  font-size:14px;
+  max-width:380px;
+  margin-bottom:3px;
+  color:var(--muted)
+}
+
+.masters-list {
+  display:grid;
+  grid-template-columns:1fr 1fr 1.12fr;
+  margin-top:32px;
+  border-top:1px solid var(--line)
+}
+
+.masters-list article {
+  padding:30px 32px 12px 0
+}
+
+.masters-list article+article {
+  padding-left:30px;
+  border-left:1px solid var(--line)
+}
+
+.project-type {
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  color:var(--muted)
+}
+
+.masters-list h4 {
+  font:30px/1.3 var(--serif);
+  margin:10px 0
+}
+
+.masters-list p {
+  font-size:14px;
+  line-height:1.7
+}
+
+.project-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  align-items:center
+}
+
+.project-links a,.project-links button {
+  padding:0;
+  background:none;
+  text-decoration:none;
+  border-bottom:1px solid #a4af8e;
+  font-size:12px;
+  color:var(--olive-dark)
+}
+
+.masters-list .appetit-summary {
+  display:flex;
+  gap:17px;
+  padding-right:0
+}
+
+.poster-thumb {
+  align-self:center;
+  padding:5px;
+  background:#f4f4ef;
+  transform:rotate(4deg);
+  width:83px;
+  flex:none;
+  box-shadow:3px 4px 8px #0001
+}
+
+.poster-thumb:hover {
+  transform:rotate(0)
+}
+
+.poster-thumb img {
+  width:100%
+}

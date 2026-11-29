@@ -1,0 +1,432 @@
+/* First-year details, compact community badges, and photographs with room to breathe. */
+.hero-purpose {
+  font-size:15px;
+  line-height:1.75;
+  max-width:560px;
+  color:var(--muted);
+  margin-top:-6px
+}
+
+.first-year {
+  position:relative;
+  display:inline-block;
+  white-space:nowrap;
+  font-size:1.15em;
+  line-height:1.2;
+  padding-right:5px
+}
+
+.first-year svg {
+  position:absolute;
+  left:-3px;
+  bottom:-12px;
+  width:calc(100% + 15px);
+  height:22px;
+  fill:none;
+  stroke:#839465;
+  stroke-width:1.6;
+  stroke-linecap:round;
+  animation:first-year-spark 5s ease-in-out infinite
+}
+
+@keyframes first-year-spark {
+  0%,65%,100% {
+    transform:rotate(-2deg);
+    opacity:.75
+  }
+  76% {
+    transform:rotate(2deg) translateY(-2px);
+    opacity:1
+  }
+  88% {
+    transform:rotate(-2deg);
+    opacity:1
+  }
+}
+
+.flip-doodle {
+  position:absolute;
+  right:-27px;
+  bottom:-25px;
+  width:79px;
+  height:72px;
+  z-index:2;
+  fill:none;
+  stroke:var(--olive-dark);
+  stroke-width:2.4;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  pointer-events:none;
+  filter:drop-shadow(1px 1px 0 white)
+}
+
+.flip-loop {
+  animation:flip-buzz 5s ease-in-out infinite;
+  transform-origin:45px 45px
+}
+
+.flip-spark {
+  animation:flip-twinkle 3s ease-in-out infinite;
+  transform-origin:center
+}
+
+.portrait-flip:hover .flip-loop,.portrait-flip:focus-visible .flip-loop {
+  animation:flip-buzz 1s ease-in-out infinite
+}
+
+@keyframes flip-buzz {
+  0%,60%,100% {
+    transform:rotate(-8deg)
+  }
+  68%,84% {
+    transform:rotate(4deg)
+  }
+  76%,92% {
+    transform:rotate(-8deg)
+  }
+}
+
+@keyframes flip-twinkle {
+  0%,100% {
+    opacity:.55
+  }
+  50% {
+    opacity:1
+  }
+}
+
+.portrait figcaption {
+  padding-block:21px
+}
+
+.affiliation {
+  margin-top:50px
+}
+
+.education-grid {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:stretch
+}
+
+.education-grid>.path-card {
+  padding:27px 30px;
+  display:flex;
+  flex-direction:column
+}
+
+.education-grid .leadership-moments {
+  margin-top:auto;
+  padding-top:18px
+}
+
+.education-grid .card-story {
+  margin-bottom:23px
+}
+
+.education-grid>.path-card:last-child {
+  grid-column:1/-1;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  column-gap:50px
+}
+
+.education-grid>.path-card:last-child .card-top {
+  grid-column:1/-1;
+  margin-bottom:14px
+}
+
+.education-grid>.path-card:last-child .card-label,.education-grid>.path-card:last-child h4,.education-grid>.path-card:last-child .card-story {
+  grid-column:1
+}
+
+.education-grid>.path-card:last-child .leadership-moments {
+  grid-column:2;
+  grid-row:2/6;
+  border-top:0;
+  border-left:1px solid var(--line);
+  margin:0;
+  padding:0 0 0 30px;
+  align-content:center;
+  gap:15px
+}
+
+.education-grid>.path-card:last-child .card-story {
+  margin-bottom:0
+}
+
+.community-footnote {
+  grid-column:1/-1;
+  font-size:12px;
+  color:var(--muted);
+  border-top:1px solid var(--line);
+  padding-top:15px;
+  margin:22px 0 0
+}
+
+.role-badge {
+  width:52px;
+  min-height:60px;
+  flex:none;
+  border:1px solid #dce5d0;
+  border-radius:12px;
+  background:#f2f5eb;
+  display:grid;
+  justify-items:center;
+  align-content:center;
+  color:#5b713f;
+  padding:3px
+}
+
+.role-badge svg {
+  width:35px;
+  height:35px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.5;
+  stroke-linecap:round;
+  stroke-linejoin:round
+}
+
+.role-badge>span {
+  font:600 9px/1.3 var(--sans);
+  letter-spacing:.08em
+}
+
+.role-badge.ubai {
+  background:#f0f3f7;
+  color:#506682;
+  border-color:#dae2ec
+}
+
+.role-badge.tnp {
+  background:#f8f2e9;
+  color:#8b704b;
+  border-color:#e8decd
+}
+
+.role-badge.iot {
+  background:#edf4f1;
+  color:#4f7b71;
+  border-color:#d9e7df
+}
+
+.role-badge.gdsc {
+  background:#f4f0e9;
+  color:#81705a;
+  border-color:#e5ded1
+}
+
+.leadership-moment strong {
+  font-size:14px;
+  font-weight:600
+}
+
+.leadership-moment small {
+  font-size:12px;
+  margin-top:3px
+}
+
+.practice-grid .path-card:nth-last-child(-n+2) {
+  grid-column:span 2
+}
+
+.practice-grid .institute-card h4 {
+  font-size:26px
+}
+
+.practice-grid .institute-card {
+  background:#fbfcf8
+}
+
+.desk-photos {
+  align-items:start
+}
+
+.desk-photo-button {
+  position:relative;
+  display:block;
+  width:100%;
+  padding:0;
+  background:transparent;
+  cursor:zoom-in
+}
+
+.desk-photos img {
+  height:auto;
+  aspect-ratio:auto;
+  max-height:none;
+  object-fit:contain;
+  object-position:center
+}
+
+.photo-expand {
+  position:absolute;
+  right:12px;
+  bottom:12px;
+  width:34px;
+  height:34px;
+  display:grid;
+  place-items:center;
+  background:#ffffffe8;
+  border-radius:50%;
+  font:22px/1 var(--serif);
+  color:var(--olive-dark);
+  transition:transform .2s
+}
+
+.desk-photo-button:hover .photo-expand {
+  transform:translate(2px,-2px)
+}
+
+.workspace-dialog {
+  width:min(1100px,calc(100% - 30px))
+}
+
+.workspace-dialog .workspace-full {
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  border-radius:3px
+}
+
+.album-links {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:22px 16px
+}
+
+.album-links a {
+  border:0;
+  padding:0;
+  min-width:0;
+  display:block
+}
+
+.album-links img {
+  width:100%;
+  height:auto;
+  aspect-ratio:1;
+  object-fit:contain;
+  border-radius:3px;
+  box-shadow:0 4px 12px #26321d12;
+  transition:transform .2s
+}
+
+.album-links a:hover img {
+  transform:translateY(-3px)
+}
+
+.album-links .album-text {
+  display:block;
+  padding-top:9px
+}
+
+.album-links strong {
+  font-size:12px;
+  line-height:1.5
+}
+
+.album-links .album-text>span {
+  font-size:11px;
+  line-height:1.4;
+  display:block;
+  margin-top:3px
+}
+
+.music-favorites h4 {
+  margin-bottom:22px
+}
+
+.music-songs {
+  margin-top:25px
+}
+
+@media(max-width:1050px) and (min-width:761px) {
+  .education-grid>.path-card {
+    padding:23px
+  }
+  .education-grid>.path-card:last-child {
+    column-gap:24px
+  }
+  .album-links {
+    gap:20px 12px
+  }
+  .flip-doodle {
+    width:65px;
+    right:-20px
+  }
+}
+
+@media(max-width:760px) {
+  .hero-purpose {
+    font-size:15px
+  }
+  .flip-doodle {
+    width:60px;
+    height:57px;
+    right:-20px;
+    bottom:-24px
+  }
+  .education-grid {
+    grid-template-columns:1fr
+  }
+  .education-grid>.path-card {
+    padding:23px
+  }
+  .education-grid>.path-card:last-child {
+    display:flex;
+    grid-column:auto
+  }
+  .education-grid>.path-card:last-child .leadership-moments {
+    border-left:0;
+    border-top:1px solid var(--line);
+    padding:18px 0 0;
+    margin-top:22px;
+    gap:15px
+  }
+  .education-grid>.path-card:last-child .card-top {
+    margin-bottom:16px
+  }
+  .community-footnote {
+    line-height:1.7
+  }
+  .practice-grid .path-card:nth-last-child(-n+2) {
+    grid-column:auto
+  }
+  .desk-photos img {
+    height:auto
+  }
+  .album-links {
+    gap:20px 14px
+  }
+  .album-links strong {
+    font-size:12px
+  }
+  .album-links .album-text>span {
+    font-size:11px
+  }
+  .workspace-dialog {
+    padding:20px 16px 24px
+  }
+  .workspace-dialog h2 {
+    font-size:31px
+  }
+  .first-year svg {
+    bottom:-10px
+  }
+}
+
+@media(max-width:380px) {
+  .album-links {
+    grid-template-columns:repeat(2,minmax(0,1fr))
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .first-year svg,.flip-loop,.flip-spark {
+    animation:none!important
+  }
+  .album-links img,.photo-expand {
+    transition:none
+  }
+}

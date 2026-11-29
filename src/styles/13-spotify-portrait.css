@@ -1,0 +1,18 @@
+/* Keep the genuine Spotify avatar intact inside the music print. */
+.music-open .interest-print {
+  transform:rotate(-2deg);
+  padding:18px;
+  background:#fff
+}
+
+.music-open .interest-print img {
+  height:auto;
+  aspect-ratio:1;
+  object-fit:contain;
+  border-radius:3px
+}
+
+.music-open .interest-print figcaption {
+  font-size:22px;
+  padding-top:19px
+}

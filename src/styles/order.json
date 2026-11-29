@@ -1,0 +1,20 @@
+[
+  "styles/00-tokens.css",
+  "styles/01-base-and-header.css",
+  "styles/02-hero-and-affiliations.css",
+  "styles/03-research.css",
+  "styles/04-story-and-reading.css",
+  "styles/05-contact-and-dialogs.css",
+  "styles/06-responsive-and-accessibility.css",
+  "styles/07-research-and-story-refinements.css",
+  "styles/08-chapters-shelf-and-cat.css",
+  "styles/09-project-photographs.css",
+  "styles/10-portrait-story-and-workspaces.css",
+  "styles/11-introduction-community-and-albums.css",
+  "styles/12-interest-doodles-and-contact.css",
+  "styles/13-spotify-portrait.css",
+  "styles/14-undergraduate-projects.css",
+  "styles/15-reading-threads.css",
+  "styles/16-project-and-workspace-details.css",
+  "styles/17-production-polish.css"
+]

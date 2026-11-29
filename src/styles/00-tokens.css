@@ -1,0 +1,11 @@
+:root {
+  --ink:#252c21;
+  --olive:#59643a;
+  --olive-dark:#3f4928;
+  --muted:#62675b;
+  --line:#d9dfce;
+  --wash:#f1f4e9;
+  --paper:#fff;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif
+}
