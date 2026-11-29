@@ -34,3 +34,10 @@ The refined production page was checked at desktop width and 390px mobile width.
 The bachelor’s introduction was removed and the section now credits Dr. Kasi Viswanath and Sai Sudha Kothacheruvu. All three project cards use labeled interface reconstructions. ID Card Scanner and Code Tutor retain their original screenshots inside native disclosure controls, which were opened during browser checks. Quizzer’s image opens its project dialog.
 
 Warm olive accents, pale olive photo frames, and wavy section boundaries were reviewed at desktop and 390px mobile widths. The footer shows “Thanks for being here” and the new invitation doodle, with both social links visible on mobile. The VISTA subtitle now says “grounded in educational theories.” No horizontal overflow or browser console errors were observed. Static build and asset, anchor, and publication-boundary checks passed with 44 referenced assets and 47 IDs.
+
+
+## Flight and chapter refinement
+
+Added a decorative flight path connecting the PhD introduction and VISTA, with olive bird drawings beside their headings. Curved dividers separate master’s and bachelor’s projects. Book drawings now sit beside the chapter headings. The master’s subtitle reads “From models to useful interaction systems.” Advisor and collaborator credits appear in every bachelor’s card. Butterfly drawings accompany the story, and the learning subtitle is italic. The workspaces heading retains “Two desks. Different views.” beside a bird.
+
+Desktop and 390px mobile review found no horizontal overflow or heading/doodle overlap. Project dialog opening and closing still work. No browser console errors were observed. Decorative SVGs are hidden from assistive technology, and the new motion respects reduced-motion preferences.

@@ -1,0 +1,121 @@
+/* A flight thread connects current research; curves separate earlier chapters. */
+.phd-thread { position: relative; }
+.research-flight-path {
+  position: absolute;
+  left: -43px;
+  top: 105px;
+  width: 34px;
+  height: calc(100% - 155px);
+  fill: none;
+  stroke: var(--olive);
+  stroke-width: 1.2;
+  stroke-dasharray: 3 9;
+  stroke-linecap: round;
+  opacity: .52;
+  pointer-events: none;
+}
+.research-flight-path path { vector-effect: non-scaling-stroke; }
+.flight-bird {
+  display: inline-block;
+  width: 66px;
+  height: 49px;
+  fill: none;
+  stroke: var(--olive);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+  vertical-align: middle;
+}
+#work-title .flight-bird { margin-left: 19px; width: 79px; height: 59px; }
+.flight-title { display: flex; align-items: center; gap: 20px; }
+.flight-title .flight-bird { flex: none; }
+.bird-wing { transform-origin: 45px 39px; transition: transform .45s ease; }
+.bird-body { transition: transform .45s ease; }
+.chapter-curve {
+  display: block;
+  width: 100%;
+  height: 56px;
+  margin: 82px 0 30px;
+  overflow: visible;
+  fill: none;
+  stroke: var(--olive);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  opacity: .8;
+  pointer-events: none;
+}
+.chapter-curve path { vector-effect: non-scaling-stroke; }
+.curve-sparkle { fill: var(--paper); }
+.research .masters-heading {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 32px;
+  margin-top: 0;
+  padding-top: 0;
+}
+.research .masters-heading h3 { order: 0; margin: 0; }
+.research .masters-heading .chapter-doodle {
+  position: static;
+  order: 1;
+  width: 76px;
+  height: 64px;
+  flex: 0 0 76px;
+}
+.community-projects { margin-top: 0; }
+.community-project-grid .mentor-line {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: auto;
+  margin-bottom: 20px;
+  color: var(--muted);
+}
+.community-project-grid .project-links { margin-top: 0; }
+.butterfly-doodle {
+  width: 186px;
+  height: 124px;
+  bottom: 46px;
+  stroke-width: 1.5;
+  transform: rotate(-6deg);
+}
+.butterfly-trail { stroke-dasharray: 3 7; opacity: .6; }
+.butterfly-one, .butterfly-two { transform-box: fill-box; transform-origin: center; transition: transform .6s ease; }
+.path-heading > .learning-subtitle {
+  max-width: none;
+  font: italic 18px/1.6 var(--serif);
+  color: var(--olive-dark);
+}
+.workspace-note { display: flex; align-items: center; gap: 13px; }
+.workspace-note .flight-bird { width: 56px; height: 44px; }
+.workspace-note p { margin: 0; color: var(--olive-dark); font: italic 18px/1.6 var(--serif); }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .section-intro:hover .bird-wing,
+  .vista-project:hover .bird-wing,
+  .workspace-pair:hover .bird-wing { transform: rotate(-11deg); }
+  .section-intro:hover .bird-body,
+  .vista-project:hover .bird-body,
+  .workspace-pair:hover .bird-body { transform: translateY(-3px); }
+  .story-intro:hover .butterfly-one { transform: translateY(-5px) rotate(7deg) scaleX(.9); }
+  .story-intro:hover .butterfly-two { transform: translateY(-3px) rotate(-8deg) scaleX(.9); }
+}
+@media (max-width: 1050px) {
+  .research-flight-path { left: -27px; width: 20px; }
+  .path-heading > .learning-subtitle { max-width: 470px; }
+}
+@media (max-width: 760px) {
+  .research-flight-path { left: -14px; width: 10px; top: 105px; opacity: .4; }
+  #work-title .flight-bird { width: 53px; height: 42px; margin-left: 10px; }
+  .flight-title .flight-bird { width: 53px; height: 42px; }
+  .chapter-curve { margin: 55px 0 28px; height: 38px; }
+  .research .masters-heading { gap: 12px; align-items: flex-start; }
+  .research .masters-heading h3 { flex: 1; min-width: 0; font-size: 29px; }
+  .research .masters-heading .chapter-doodle { flex-basis: 46px; width: 46px; height: 43px; margin-top: 4px; }
+  .butterfly-doodle { display: block; position: static; width: 140px; height: 94px; margin: 18px 0 0 auto; }
+  .story-intro { padding-right: 0; }
+  .path-heading > .learning-subtitle { font-size: 18px; margin-top: 12px; }
+  .workspace-note { margin-top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bird-body, .bird-wing, .butterfly-one, .butterfly-two { transition: none; animation: none; }
+}

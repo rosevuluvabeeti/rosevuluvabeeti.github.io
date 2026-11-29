@@ -35,6 +35,7 @@ Open the local address printed by the preview command. It binds only to `127.0.0
 | Colors and font families | `src/styles/00-tokens.css` |
 | Surface, spacing, and motion refinements | `src/styles/17-production-polish.css` |
 | Warm olive palette, Polaroid frames, wavy dividers, footer | `src/styles/18-olive-refinements.css` |
+| Bird flight, butterflies, chapter curves and book placement | `src/styles/19-flight-and-chapters.css` |
 | Fonts, layout, all other styles | `src/styles/` in the order listed in `order.json` |
 | Interactive behavior | `src/js/features/` |
 | Photos, project pictures, music artwork | `public/assets/photos/`, `projects/`, `music/` |
