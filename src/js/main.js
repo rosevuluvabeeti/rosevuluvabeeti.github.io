@@ -1,3 +1,4 @@
+import { initResearchFlight } from "./features/research-flight.js";
 import { initPortrait } from "./features/portrait.js";
 import { initReadingShelf } from "./features/reading-shelf.js";
 import { initInterests } from "./features/interests.js";
@@ -15,3 +16,5 @@ initCat();
 initDialogs();
 initContact();
 initResponsiveImages();
+
+initResearchFlight();

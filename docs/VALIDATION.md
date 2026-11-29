@@ -41,3 +41,9 @@ Warm olive accents, pale olive photo frames, and wavy section boundaries were re
 Added a decorative flight path connecting the PhD introduction and VISTA, with olive bird drawings beside their headings. Curved dividers separate master’s and bachelor’s projects. Book drawings now sit beside the chapter headings. The master’s subtitle reads “From models to useful interaction systems.” Advisor and collaborator credits appear in every bachelor’s card. Butterfly drawings accompany the story, and the learning subtitle is italic. The workspaces heading retains “Two desks. Different views.” beside a bird.
 
 Desktop and 390px mobile review found no horizontal overflow or heading/doodle overlap. Project dialog opening and closing still work. No browser console errors were observed. Decorative SVGs are hidden from assistive technology, and the new motion respects reduced-motion preferences.
+
+## Muted maple and GitHub Pages release
+
+Replaced burgundy/pink with muted maple red, pale natural Polaroid borders, and white surfaces. Removed the continuous flight route; three heading birds settle subtly with two short static traces. Reduced-motion preferences disable the settling animation. Updated IEEE, Coders’ Club, and English Club to explicitly say Member. Removed Sai Sudha credits from all bachelor’s cards and dialogs. Alan Hunt remains only on Appétit.
+
+Build and asset checks pass with 44 references and 47 IDs. Desktop at 1460px and mobile at 390px have no horizontal overflow. All three bachelor’s dialogs and MyVictor open, show corrected credits, and close with Escape. No browser console errors. The GitHub Pages origin includes the repository path.

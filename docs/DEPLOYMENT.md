@@ -1,16 +1,34 @@
-# Deployment notes
+# GitHub Pages deployment
 
-The source repository is `Saroja-4050/SarojaVuluvabeeti-` and must remain private. The site is public, as requested by Rose on November 29, 2026. The preview-only banner was explicitly approved for removal.
+Rose explicitly approved making `Saroja-4050/SarojaVuluvabeeti-` public and using free GitHub Pages on November 29, 2026. This supersedes the earlier private-repository requirement and deployment hold. No domain or paid plan is needed.
 
-Before publishing an update:
+## Configuration
 
-1. Run `npm ci` if the lockfile changed.
-2. Run `npm run build` and `npm run check`.
-3. Review the affected sections with the local preview. Check mobile width for layout changes.
-4. Commit the source and ready-to-use assets. Do not commit local originals, `review/`, the bundled historical preview, or credentials.
-5. Sync source through the Sites workflow and deploy its exact build artifact. The stable project identity is in `.openai/hosting.json`.
-6. Verify the returned deployment URL and public audience. Keep GitHub repository visibility private.
+- Repository: `Saroja-4050/SarojaVuluvabeeti-`.
+- Branch: `main`.
+- Expected public URL: `https://saroja-4050.github.io/SarojaVuluvabeeti-/`.
+- Pages publishing source: GitHub Actions.
+- Workflow: `.github/workflows/deploy-pages.yml`, named **Publish portfolio**.
+- Node: `.nvmrc`, currently 22.
+- Build: `npm ci`, `npm run build`, `npm run check`.
+- Published artifact: `dist/` only.
+- Website changes on `main` trigger deployment. Documentation-only changes do not.
+- Manual runs are available through `workflow_dispatch`.
 
-Only `dist/` is served. Source `.html` partials, native ES modules, documentation, Git metadata, and image originals remain outside it. The generated JavaScript is client-side code and can be inspected by visitors, as on any static website.
+## Release checks
 
-No custom domain has been purchased or configured. Change `config/site.json` and rebuild if a custom domain is added later.
+1. Build and check locally.
+2. Review desktop and mobile layouts and changed project dialogs.
+3. Commit source and production assets. Do not add ignored local notes, originals, screenshots, or historical self-contained previews.
+4. Push to `main` and wait for both build and deploy jobs.
+5. Verify HTTPS, canonical metadata, assets, project dialogs, and links from a signed-out browser.
+
+The public repository exposes source and history. The website serves only compiled browser files and approved assets. The retained historical `.env` contains EmailJS client-side service/template identifiers and a public key; it has no private API key and is not used by the replacement site. A targeted check of 218 historical blobs found no private-key/token patterns. Original image files and private research notes were not committed in this replacement.
+
+Deployment result: pending first GitHub Pages release verification.
+
+## Previous hosting
+
+GitHub first rejected Pages while the repository was private because the account plan did not support it. The repository had no Actions workflows or runs at the audit. The old Sites preview was hosted at `https://rose-vuluvabeeti.sandy-elm-3049.chatgpt.site`; it is not the canonical website and does not receive GitHub Pages updates. `.openai/hosting.json` is retained as a record of that preview.
+
+References: [GitHub Pages availability](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages), [custom deployment workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).

@@ -2,7 +2,7 @@
 
 A static portfolio for human–AI interaction, AI in education, and interactive systems for learning and everyday life.
 
-This is the replacement for the previous React portfolio. The GitHub repository is private. Only the generated `dist/` website is deployed. Browser-delivered HTML, CSS, JavaScript, and images are necessarily visible to website visitors; the repository, source organization, notes, and Git history are not served.
+This is the replacement for the previous React portfolio. Rose approved a public GitHub repository on November 29, 2026 so the portfolio can use free GitHub Pages. Only the generated `dist/` website is hosted at the portfolio URL. The source and Git history are separately visible in the public repository. Local originals, private research notes, and review files remain ignored.
 
 ## Run locally
 
@@ -36,6 +36,9 @@ Open the local address printed by the preview command. It binds only to `127.0.0
 | Surface, spacing, and motion refinements | `src/styles/17-production-polish.css` |
 | Warm olive palette, Polaroid frames, wavy dividers, footer | `src/styles/18-olive-refinements.css` |
 | Bird flight, butterflies, chapter curves and book placement | `src/styles/19-flight-and-chapters.css` |
+| Muted maple palette and centered footer | `src/styles/20-maple-preview.css` |
+| Short bird trails and landing animation styles | `src/styles/21-bird-refinement.css` |
+| Subtle bird landing on entry, hover, and focus | `src/js/features/research-flight.js` |
 | Fonts, layout, all other styles | `src/styles/` in the order listed in `order.json` |
 | Interactive behavior | `src/js/features/` |
 | Photos, project pictures, music artwork | `public/assets/photos/`, `projects/`, `music/` |
@@ -58,10 +61,21 @@ The bachelor’s project images are labeled interface reconstructions. The origi
 
 ## Publish updates
 
-The connected Sites project is identified by `.openai/hosting.json`. Its hosting output is `dist/`. Ask Codex to build, check, sync the exact source revision, and deploy that version. A GitHub push alone does not automatically publish through Sites. No runtime secrets or paid AI APIs are needed by this static site.
+Website: [Rose’s portfolio](https://saroja-4050.github.io/SarojaVuluvabeeti-/).
 
-Keep this GitHub repository private. A public site and a private repository are separate settings. GitHub Pages remains disabled. Old portfolio history is retained for rollback; the replacement is a normal commit, not a history rewrite.
+Push website changes to `main` in `Saroja-4050/SarojaVuluvabeeti-`. The **Publish portfolio** GitHub Actions workflow installs pinned dependencies, builds the website, checks assets and content boundaries, and deploys `dist/` to GitHub Pages. Documentation-only changes do not trigger a new deployment. You can also run the workflow manually from the repository’s Actions tab.
+
+Run `npm run build` and `npm run check` locally and review the preview before pushing. The workflow is in `.github/workflows/deploy-pages.yml`. The canonical URL is in `config/site.json`; keep the repository path in that URL. Assets use relative paths so they work on GitHub Pages.
+
+No domain purchase, API keys, runtime services, or paid AI calls are needed. The source repository is public by Rose’s explicit choice. Old portfolio history is retained for rollback. `.openai/hosting.json` identifies the earlier Sites preview and is not used by GitHub Pages. See `docs/DEPLOYMENT.md` for the deployment record.
 
 ## Local review material
 
 `review/`, `preview.html`, research notes, audit files, and original image folders are local-only and ignored by Git. They do not belong in a hosting upload. The older `preview.html` preserves the previous draft; use `npm run preview` or the deployed URL for the current production design.
+
+
+## Current local design preview
+
+The muted maple theme, centered footer, short bird traces, and latest content corrections are ready for local review. This is the version prepared for GitHub Pages. Run `npm run dev` to review it. Palette and footer rules live in `src/styles/20-maple-preview.css`; the subtle bird treatment is in `21-bird-refinement.css` and `src/js/features/research-flight.js`.
+
+GitHub Pages required a public repository on the current account plan. Rose explicitly chose that route. See `docs/DEPLOYMENT.md` for deployment status.

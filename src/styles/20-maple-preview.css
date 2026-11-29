@@ -1,0 +1,52 @@
+/* Muted maple accents, pale natural frames, and a centered sign-off. */
+:root {
+  --ink: #332b28;
+  --olive: #965449;
+  --olive-dark: #743e36;
+  --muted: #75665f;
+  --line: #e7ddd7;
+  --wash: #fbf7f3;
+  --paper: #fff;
+  --polaroid-paper: #f2e6da;
+  --polaroid-edge: #dfcbbd;
+  --section-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='18' viewBox='0 0 240 18'%3E%3Cpath d='M0 9C20 3 40 3 60 9S100 15 120 9S160 3 180 9S220 15 240 9' fill='none' stroke='%23965449' stroke-width='1.25' stroke-linecap='round'/%3E%3C/svg%3E");
+  --divider-sparkle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 22 22'%3E%3Cpath d='M11 2Q11 10 3 11Q11 11 11 20Q11 12 19 11Q11 10 11 2Z' fill='none' stroke='%23965449' stroke-width='1.25' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.interest-line span, .affiliation-labs span, .lab-journey span { color: #b38b77; }
+.path-card, .masters-list article, .community-project-grid article,
+.project-shot, .chapter-switch, .reading-note, .photo-slot,
+.leadership-moment, .leadership-moments, .community-clubs,
+.reading-item, .paper-thread select, .copy-email { border-color: var(--line); }
+.project-links a, .project-links button, .image-caption > span { border-bottom-color: #bb9682; }
+.mentor-line a, .professional-note a { text-decoration-color: #bb9682; }
+.photo-slot, .album-shelf, .spotify-card { background-color: var(--wash); } .reading-note { box-shadow: 7px 8px 0 var(--wash); }
+.portrait, .coffee-print.interest-print, .music-open .interest-print, .desk-photos figure {
+  box-shadow: 0 7px 22px rgb(116 62 54 / 7%), inset 0 1px 0 rgb(255 255 255 / 45%);
+}
+/* A centered sign-off keeps the invitation and its two destinations together. */
+footer.wrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding-block: 48px 56px;
+  text-align: center;
+}
+footer .footer-connect { width: 100%; gap: 0; }
+footer .footer-thanks { font-size: 30px; margin: 0 0 12px; }
+footer .footer-invitation { font-size: 19px; max-width: none; }
+footer .footer-doodle { width: 200px; height: 44px; margin: 10px 0 2px; }
+footer .wordmark { order: 1; font-size: 26px; margin-top: 10px; }
+footer .footer-links { width: 200px; }
+@media (max-width: 760px) {
+  footer .footer-thanks { font-size: 28px; }
+  footer .footer-invitation { font-size: 18px; }
+}
+
+/* Match the remaining legacy borders and community connectors to the palette. */
+.masters-list article + article,
+.community-project-grid .project-shot { border-color: var(--line); }
+.research-communities span { color: #b38b77; }
+
+.community-clubs strong small { display: block; margin-top: 2px; font-size: 11px; font-weight: 400; color: var(--muted); }

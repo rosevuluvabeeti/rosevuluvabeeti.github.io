@@ -1,0 +1,54 @@
+/* A little suggestion of a journey, with room for the research itself. */
+.flight-pause {
+  position: relative;
+  height: 0;
+  pointer-events: none;
+}
+.flight-pause svg {
+  position: absolute;
+  width: 148px;
+  height: 35px;
+  fill: none;
+  stroke: var(--olive);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-dasharray: 2 7;
+  opacity: .38;
+}
+.flight-pause--vista svg { top: -48px; left: 63%; }
+.phd-thread .bird-body { transform-origin: 50px 47px; }
+.phd-thread .bird-sparkle { opacity: .65; }
+
+/* A single, small landing replaces the looping flight across the page. */
+@media (prefers-reduced-motion: no-preference) {
+  .phd-thread .bird-settling .bird-body {
+    animation: research-bird-settle 700ms ease-out both;
+  }
+  .phd-thread .bird-settling .bird-wing {
+    animation: research-wing-fold 700ms ease-out both;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .phd-thread .section-intro:hover .bird-body,
+  .phd-thread .vista-project:hover .bird-body,
+  .phd-thread .section-intro:hover .bird-wing,
+  .phd-thread .vista-project:hover .bird-wing{ transform: none; }
+}
+@keyframes research-bird-settle {
+  0% { transform: translate(-2px, -4px) rotate(-3deg); }
+  65% { transform: translateY(1px) rotate(1deg); }
+  100% { transform: none; }
+}
+@keyframes research-wing-fold {
+  0% { transform: rotate(-8deg); }
+  38% { transform: rotate(3deg); }
+  70% { transform: rotate(-2deg); }
+  100% { transform: none; }
+}
+@media (max-width: 760px) {
+  .flight-pause svg { width: 96px; height: 23px; opacity: .3; }
+  .flight-pause--vista svg { top: -30px; left: auto; right: 7%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .phd-thread .bird-body, .phd-thread .bird-wing { animation: none; transition: none; }
+}
