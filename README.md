@@ -2,6 +2,8 @@
 
 A static portfolio for human–AI interaction, AI in education, and interactive systems for learning and everyday life.
 
+**[Visit Rose Vuluvabeeti’s research portfolio](https://rosevuluvabeeti.github.io/)** · [GitHub profile](https://github.com/rosevuluvabeeti) · [LinkedIn](https://www.linkedin.com/in/rose-vuluvabeeti/)
+
 This is the replacement for the previous React portfolio. Rose approved a public GitHub repository on November 29, 2026 so the portfolio can use free GitHub Pages. Only the generated `dist/` website is hosted at the portfolio URL. The source and Git history are separately visible in the public repository. Local originals, private research notes, and review files remain ignored.
 
 ## Run locally
