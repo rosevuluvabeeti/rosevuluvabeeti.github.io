@@ -4,9 +4,9 @@ Rose explicitly approved making `rose-4050/rose-4050.github.io` public and using
 
 ## Configuration
 
-- Repository: `rose-4050/rose-4050.github.io`.
+- Repository: `rosevuluvabeeti/rosevuluvabeeti.github.io`.
 - Branch: `main`.
-- Public URL: `https://rose-4050.github.io/`.
+- Public URL: `https://rosevuluvabeeti.github.io/`.
 - Pages publishing source: GitHub Actions.
 - Workflow: `.github/workflows/deploy-pages.yml`, named **Publish portfolio**.
 - Node: `.nvmrc`, currently 22.

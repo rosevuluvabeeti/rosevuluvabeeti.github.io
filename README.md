@@ -30,7 +30,7 @@ Open the local address printed by the preview command. It binds only to `127.0.0
 | Expanded project descriptions | `src/js/content/projects.js` |
 | Papers, courses, and talks | `src/js/content/readings.js` |
 | Coffee, music, skies, fall text | `src/js/content/interests.js` |
-| Album links and interest layout | `src/partials/interests.html` |
+| Album links and interest layout | `src/partials/music-favorites.html`, `interests.html` |
 | Email and social links | `src/partials/contact.html`, `footer.html` |
 | Colors and font families | `src/styles/00-tokens.css` |
 | Surface, spacing, and motion refinements | `src/styles/17-production-polish.css` |
@@ -47,12 +47,13 @@ Open the local address printed by the preview command. It binds only to `127.0.0
 | Photos, project pictures, music artwork | `public/assets/photos/`, `projects/`, `music/` |
 | Small vector drawings | `public/assets/illustrations/` |
 | Site URL for search and sharing metadata | `config/site.json` |
+| Name, profile images, affiliation, and search description | `config/profile.json` |
 
 ## How the files fit together
 
 `src/templates/index.html` assembles named HTML partials. `src/js/main.js` initializes independent interaction modules. Content collections are separate from the code that displays them. CSS files are concatenated in an explicit order to preserve the design’s cascade.
 
-`npm run build` creates `dist/index.html`, `styles.css`, `script.js`, `robots.txt`, `sitemap.xml`, and only the image assets used by the website. Do not edit `dist/` directly; the next build replaces it. The build does not publish source maps, source directories, originals, review artifacts, or credentials.
+`npm run build` creates the portfolio at `dist/index.html`, plus `styles.css`, `script.js`, `robots.txt`, `sitemap.xml`, and the image assets used by the website. Do not edit `dist/` directly; the next build replaces it. The build does not publish source maps, source directories, originals, review artifacts, or credentials.
 
 ## Images
 
@@ -64,11 +65,13 @@ The bachelor’s project images are labeled interface reconstructions. The origi
 
 ## Publish updates
 
-Website: [Rose’s portfolio](https://rose-4050.github.io/).
+Website: [Rose’s portfolio](https://rosevuluvabeeti.github.io/).
 
-Push website changes to `main` in `rose-4050/rose-4050.github.io`. The **Publish portfolio** GitHub Actions workflow installs pinned dependencies, builds the website, checks assets and content boundaries, and deploys `dist/` to GitHub Pages. Documentation-only changes do not trigger a new deployment. You can also run the workflow manually from the repository’s Actions tab.
+Push website changes to `main` in `rosevuluvabeeti/rosevuluvabeeti.github.io`. The **Publish portfolio** GitHub Actions workflow installs pinned dependencies, builds the website, checks assets and content boundaries, and deploys `dist/` to GitHub Pages. Documentation-only changes do not trigger a new deployment. You can also run the workflow manually from the repository’s Actions tab.
 
-Run `npm run build` and `npm run check` locally and review the preview before pushing. The workflow is in `.github/workflows/deploy-pages.yml`. The canonical URL is in `config/site.json`; the portfolio now uses the root address with no repository path. Assets use relative paths so they work on GitHub Pages.
+Run `npm run build` and `npm run check` locally and review the preview before pushing. The workflow is in `.github/workflows/deploy-pages.yml`. The canonical URL is built from `origin` and `path` in `config/site.json`. The portfolio uses the root address. GitHub does not redirect former Pages addresses after an account rename, so share the current URL. A root `<base>` keeps assets working, and the build resolves section anchors against the configured page path.
+
+Search and social metadata are generated from `config/profile.json`. Update its `modified` date when the profile content changes. The build connects the public name, portraits, affiliation, GitHub, and LinkedIn using ProfilePage/Person structured data and lists the portraits in the image sitemap. See `docs/SEARCH.md` for indexing notes.
 
 No domain purchase, API keys, runtime services, or paid AI calls are needed. The source repository is public by Rose’s explicit choice. Old portfolio history is retained for rollback. `.openai/hosting.json` identifies the earlier Sites preview and is not used by GitHub Pages. See `docs/DEPLOYMENT.md` for the deployment record.
 
