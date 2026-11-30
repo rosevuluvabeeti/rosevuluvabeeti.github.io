@@ -1,6 +1,6 @@
 {
   "name": "Rose Vuluvabeeti",
-  "description": "Rose Vuluvabeeti, a PhD student at the University at Buffalo, explores human-centered AI, human–AI interaction, and AI for learning.",
+  "description": "Rose Vuluvabeeti, a PhD student at the University at Buffalo, studies human–AI interaction through a human-centered approach to AI for learning and everyday life.",
   "jobTitle": "PhD student in Computer Science and Engineering",
   "affiliation": {"@type": "CollegeOrUniversity", "name": "University at Buffalo", "url": "https://www.buffalo.edu/"},
   "sameAs": ["https://github.com/rosevuluvabeeti", "https://www.linkedin.com/in/rose-vuluvabeeti"],
