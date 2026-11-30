@@ -11,6 +11,8 @@ The preferred URL is `https://rosevuluvabeeti.github.io/`. Rose approved the ful
 
 ## Indexing
 
+On November 30, 2026, Google verified ownership through the HTML meta tag and accepted the sitemap submission. URL Inspection initially reported the new homepage as unknown to Google. The indexing request then succeeded and added the URL to Google's priority crawl queue. This is a crawl request, not confirmation that the page is already indexed.
+
 The Search Console URL-prefix property `https://rosevuluvabeeti.github.io/` covers the portfolio. After verifying ownership, submit `https://rosevuluvabeeti.github.io/sitemap.xml` and inspect the canonical page URL to request indexing. Search Console is the place to check Google's actual indexing state.
 
 The public HTML gives Google a full name, descriptive portrait text, crawlable image URLs, and consistent profile links. These signals support discovery; they do not guarantee a particular position, a knowledge panel, or a photo next to a search result. Google may take days to weeks to crawl a changed page. A full-name address helps visitors recognize the site but is not by itself an indexing or ranking guarantee.

@@ -1,5 +1,7 @@
 # GitHub Pages deployment
 
+Current site: **https://rosevuluvabeeti.github.io/**. Rose explicitly approved the full-name username on November 30, 2026. Earlier entries below preserve the deployment history.
+
 Rose explicitly approved making `rose-4050/rose-4050.github.io` public and using free GitHub Pages on November 29, 2026. This supersedes the earlier private-repository requirement and deployment hold. No domain or paid plan is needed.
 
 ## Configuration
@@ -46,3 +48,13 @@ GitHub confirmed the account rename to `rose-4050` on November 29, 2026. The por
 The identity update deployed successfully from `6db76e2d739ddfc799f8a3d99c3c363a0639ae66`: [successful run](https://github.com/rose-4050/rose-4050.github.io/actions/runs/46314853683). All five main output files match the reviewed local build byte-for-byte, and all 44 assets respond successfully over HTTPS without authentication. Public-browser checks confirm the Rose canonical URL, no old GitHub-owner links in the page, working cat captions, and a 390px layout without overflow or console errors.
 
 The GitHub public profile now links to `https://rose-4050.github.io/` and the existing Rose LinkedIn URL. Profile name remains Rose Vuluvabeeti. No credentials, paid services, or account privileges were changed.
+
+## Full-name identity, November 30, 2026
+
+GitHub confirmed `rosevuluvabeeti` on the same account ID. The portfolio repository is now `rosevuluvabeeti/rosevuluvabeeti.github.io`, and the local Git remote, repository homepage, GitHub profile website, portfolio GitHub links, canonical URL, sitemap, and social metadata use the new address. Memberships remain active: owner in `droneslab` and member in `UB-A2IL-Lab`. Other project configurations were left alone as requested.
+
+The approved introduction, research summary, story, project taglines, and contact invitation were published with the ProfilePage/Person metadata and portrait image sitemap. The existing design and photographs were retained. Source commit `d25d36a01a7efe7d5afa6d95c7d3d05e10b045d6` passed [Publish portfolio run 46361147184](https://github.com/rosevuluvabeeti/rosevuluvabeeti.github.io/actions/runs/46361147184). All 51 published files matched the local build byte-for-byte over unauthenticated HTTPS.
+
+Google Search Console ownership was verified with the HTML tag, and the sitemap submission was accepted. The earlier `/rose-vuluvabeeti/` path proposal was not deployed. GitHub does not redirect former Pages URLs after an account rename; share the new root URL.
+
+URL Inspection accepted the indexing request and confirmed that the new homepage was added to a priority crawl queue. Search inclusion and image presentation remain controlled by Google.

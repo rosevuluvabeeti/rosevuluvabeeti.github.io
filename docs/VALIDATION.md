@@ -1,5 +1,11 @@
 # Validation record
 
+## November 30, 2026: full-name URL and research framing
+
+Build and content checks passed, including 46 referenced assets, 47 unique HTML IDs, section anchors, canonical/ProfilePage consistency, portrait image sitemap entries, and private-content boundaries. The live deployment served all 51 output files byte-for-byte identical to the local build. Desktop introduction and 390px mobile story screenshots were reviewed; the mobile page had no horizontal overflow. Portrait flipping, the VISTA project dialog and classroom image, and the Courses shelf were checked during this copy-and-routing revision. The published page reports the new canonical address and GitHub profile link.
+
+Historical validation records follow.
+
 Checked November 29, 2026.
 
 ## Source and behavior
