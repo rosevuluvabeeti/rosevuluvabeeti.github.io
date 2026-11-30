@@ -112,17 +112,6 @@ export const readings = {
     url: "https://research.google/blog/generative-ui-a-rich-custom-visual-interactive-user-experience-for-any-prompt/",
     action: "Open the article",
   },
-  gpt: {
-    category: "papers",
-    thread: "foundations",
-    label: "The foundations",
-    meta: "Paper · Radford and colleagues · 2018",
-    title: "The original GPT paper",
-    description:
-      "Improving Language Understanding by Generative Pre-Training. One of the foundations I loved reading as I learned about language models.",
-    url: "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
-    action: "Read the paper",
-  },
   lived: {
     category: "papers",
     thread: "life",
