@@ -1,0 +1,8 @@
+/* Key research phrases use the existing maple accent without changing type scale. */
+.hci-term {
+  color: var(--olive);
+  font-family: inherit;
+  font-size: inherit;
+  font-style: italic;
+  font-weight: inherit;
+}

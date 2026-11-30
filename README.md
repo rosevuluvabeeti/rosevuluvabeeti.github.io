@@ -33,6 +33,7 @@ Open the local address printed by the preview command. It binds only to `127.0.0
 | Album links and interest layout | `src/partials/music-favorites.html`, `interests.html` |
 | Email and social links | `src/partials/contact.html`, `footer.html` |
 | Colors and font families | `src/styles/00-tokens.css` |
+| Italic maple accents on research phrases | `src/styles/25-research-emphasis.css`; mark phrases with `em.hci-term` in content |
 | Surface, spacing, and motion refinements | `src/styles/17-production-polish.css` |
 | Warm olive palette, Polaroid frames, wavy dividers, footer | `src/styles/18-olive-refinements.css` |
 | Bird flight, butterflies, chapter curves and book placement | `src/styles/19-flight-and-chapters.css` |

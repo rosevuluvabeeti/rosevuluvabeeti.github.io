@@ -1,7 +1,7 @@
 export const shelfCopy = {
   papers: {
     title: "Papers &amp; ideas<br><em>that shaped my research direction.</em>",
-    copy: "Reading across <em>human–AI interaction</em>, <em>AI in education</em>, and <em>personal, malleable interfaces</em>. Ideas I return to and questions I’m still following.",
+    copy: "Reading across <em class='hci-term'>human–AI interaction</em>, <em class='hci-term'>AI in education</em>, and <em class='hci-term'>personal, malleable interfaces</em>. Ideas I return to and questions I’m still following.",
   },
   courses: {
     title: "Courses that made<br><em>learning fun.</em>",
