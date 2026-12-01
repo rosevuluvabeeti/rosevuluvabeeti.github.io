@@ -18,7 +18,7 @@ const profileImages = profile.images.map(image => ({
 const profileSchema = {
   '@context': 'https://schema.org', '@type': 'ProfilePage',
   '@id': `${pageUrl}#profile`, url: pageUrl, name: profile.name,
-  description: profile.description, dateModified: profile.modified,
+  description: profile.description,
   primaryImageOfPage: profileImages[0],
   mainEntity: {
     '@type': 'Person', '@id': `${pageUrl}#person`, name: profile.name,
