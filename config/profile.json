@@ -1,12 +1,25 @@
 {
   "name": "Rose Vuluvabeeti",
-  "description": "Rose Vuluvabeeti, a PhD student at the University at Buffalo, studies human–AI interaction through a human-centered approach to AI for learning and everyday life.",
+  "description": "Rose Vuluvabeeti is a University at Buffalo PhD student exploring human–AI collaboration, context-aware agents, and generative interfaces for learning and everyday life.",
   "jobTitle": "PhD student in Computer Science and Engineering",
-  "affiliation": {"@type": "CollegeOrUniversity", "name": "University at Buffalo", "url": "https://www.buffalo.edu/"},
-  "sameAs": ["https://github.com/rosevuluvabeeti", "https://www.linkedin.com/in/rose-vuluvabeeti"],
-  "images": [
-    {"path": "assets/photos/rose-poster-wall.webp", "caption": "Rose Vuluvabeeti in a black outfit in front of a colorful wall of illustrated posters"},
-    {"path": "assets/photos/rose.jpg", "caption": "Rose Vuluvabeeti at a University at Buffalo engineering event"}
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "University at Buffalo",
+    "url": "https://www.buffalo.edu/"
+  },
+  "sameAs": [
+    "https://github.com/rosevuluvabeeti",
+    "https://www.linkedin.com/in/rose-vuluvabeeti"
   ],
-  "modified": "2026-11-30"
+  "images": [
+    {
+      "path": "assets/photos/rose-poster-wall.webp",
+      "caption": "Rose Vuluvabeeti in a black outfit in front of a colorful wall of illustrated posters"
+    },
+    {
+      "path": "assets/photos/rose.jpg",
+      "caption": "Rose Vuluvabeeti at a University at Buffalo engineering event"
+    }
+  ],
+  "modified": "2026-12-02"
 }
