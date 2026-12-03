@@ -26,6 +26,7 @@ dialog,
   background-color: var(--paper);
   background-image: none;
 }
+
 .reading-note {
   box-shadow: 0 8px 26px rgb(37 44 33 / 5%);
 }
@@ -187,6 +188,7 @@ dialog h3 {
     transform: translateY(-3px) rotate(-2deg);
   }
 
+
   .margin-note:hover .little-star {
     transform: rotate(12deg) scale(1.04);
   }
@@ -200,6 +202,7 @@ dialog h3 {
   .path-card:focus-within .card-doodle {
     transform: translateY(-3px) rotate(-2deg);
   }
+
 }
 
 @media (max-width: 760px) {

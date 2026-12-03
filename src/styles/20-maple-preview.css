@@ -19,7 +19,8 @@
 .reading-item, .paper-thread select, .copy-email { border-color: var(--line); }
 .project-links a, .project-links button, .image-caption > span { border-bottom-color: #bb9682; }
 .mentor-line a, .professional-note a { text-decoration-color: #bb9682; }
-.photo-slot, .album-shelf, .spotify-card { background-color: var(--wash); } .reading-note { box-shadow: 7px 8px 0 var(--wash); }
+.photo-slot, .album-shelf, .spotify-card { background-color: var(--wash); }
+.reading-note { box-shadow: 7px 8px 0 var(--wash); }
 .portrait, .coffee-print.interest-print, .music-open .interest-print, .desk-photos figure {
   box-shadow: 0 7px 22px rgb(116 62 54 / 7%), inset 0 1px 0 rgb(255 255 255 / 45%);
 }

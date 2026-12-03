@@ -32,7 +32,7 @@
   .phd-thread .section-intro:hover .bird-body,
   .phd-thread .vista-project:hover .bird-body,
   .phd-thread .section-intro:hover .bird-wing,
-  .phd-thread .vista-project:hover .bird-wing{ transform: none; }
+  .phd-thread .vista-project:hover .bird-wing { transform: none; }
 }
 @keyframes research-bird-settle {
   0% { transform: translate(-2px, -4px) rotate(-3deg); }
